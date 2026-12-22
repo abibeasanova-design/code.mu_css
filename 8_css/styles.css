@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: #333;
+}
+
+.parent {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    height: 200px;
+    border: 1px solid red;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+.child {
+    width: 60px;
+    height: 80px;
+    border: 1px solid green;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.row {
+    flex-direction: row;  /*слева направо*/
+}
+
+.row-reverse {
+    flex-direction: row-reverse;  
+}
+
+.column {
+    flex-direction: column;     /*сверху вниз*/
+}
+
+.column-reverse {
+    flex-direction: column-reverse;    
+}
+
+.justify-end {
+    justify-content: flex-end;  /*к концу главной оси*/
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.align-stretch {
+    align-items: stretch;  /*растягивает элементы*/
+}
+
+.child.no-height {
+    height: auto;
+    width: 60px;
+}
+
+.self-end {
+    align-self: flex-end;
+}
+
+.order-last {
+    order: 1;
+}

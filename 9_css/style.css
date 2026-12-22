@@ -1,0 +1,167 @@
+.grid-container {
+    display: grid;
+    border: 2px solid #696989;
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 600px;
+    box-sizing: border-box;
+}
+.grid-container > div {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+#task1_1 { display: grid; }
+#task1_2 { grid-template-columns: 200px 200px; }
+#task1_3 { grid-template-columns: 150px 150px 150px; }
+#task1_4 { grid-template-columns: 100px 150px 200px; }
+
+#task2_1 { grid-template-columns: 1fr 1fr; }
+#task2_2 { grid-template-columns: 1fr 1fr 1fr; }
+
+#task3_1 { grid-template-columns: 1fr 1fr 1.5fr; }
+#task3_2 { grid-template-columns: 1fr 1.5fr 2.5fr; }
+
+#task4_1 { grid-template-columns: 100px 1fr 1fr; }
+#task4_2 { grid-template-columns: 100px 1fr 1.5fr 100px; }
+
+#task5_1 { grid-template-columns: 20% 1fr 1fr; }
+#task5_2 { grid-template-columns: 100px 20% 1fr 2fr 4fr; }
+
+#task6_1 { grid-template-columns: repeat(4, 1fr); }
+#task6_2 { grid-template-columns: repeat(4, 100px) repeat(3, 2fr); }
+#task6_3 { grid-template-columns: repeat(2, 100px) repeat(3, 200px) 1fr repeat(2, 10%); }
+
+#task7_1 { grid-template-columns: 200px auto; }
+#task7_2 { grid-template-columns: 100px 150px auto; }
+
+#task8_1 { grid-template-columns: repeat(auto-fill, 200px); }
+
+#task9_1 {
+    width: 600px;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+#task9_2 {
+    width: 400px;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+#task10_1 { grid-template-rows: 100px 150px 200px; }
+#task10_2 { grid-template-rows: repeat(3, 1fr); }
+
+#task11_1 { grid-template-columns: repeat(4, 1fr); }
+#task11_1 > div:nth-child(n+5) {
+    grid-row: span 2; /* растянуть на 2 ряда */
+}
+#task11_2 {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 50px 150px;
+}
+
+#task12_1 {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 50px);
+}
+#task12_1 > div:nth-child(1) { grid-column: 1; grid-row: 1; }
+#task12_1 > div:nth-child(2) { grid-column: 1; grid-row: 2 / span 2; }
+#task12_1 > div:nth-child(3) { grid-column: 2; grid-row: 1; }
+#task12_1 > div:nth-child(4) { grid-column: 2; grid-row: 2; }
+#task12_1 > div:nth-child(5) { grid-column: 2; grid-row: 3; }
+
+#task12_2 {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(4, 50px);
+}
+#task12_2 > div:nth-child(1) { grid-column: 1; grid-row: 1 / span 4; }
+#task12_2 > div:nth-child(2) { grid-column: 2; grid-row: 1; }
+#task12_2 > div:nth-child(3) { grid-column: 2; grid-row: 2; }
+#task12_2 > div:nth-child(4) { grid-column: 2; grid-row: 3; }
+#task12_2 > div:nth-child(5) { grid-column: 2; grid-row: 4; }
+
+#task13_1 {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px 100px;
+}
+#task13_1 > div:nth-child(1) { grid-column: 1; grid-row: 1; }
+#task13_1 > div:nth-child(2) { grid-column: 2; grid-row: 1; }
+#task13_1 > div:nth-child(3) { grid-column: 1; grid-row: 2; }
+#task13_1 > div:nth-child(4) { grid-column: 2; grid-row: 2; }
+
+#task13_2 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 50px);
+}
+#task13_2 > div:nth-child(1) { grid-column: 1 / -1; grid-row: 1; }
+#task13_2 > div:nth-child(2) { grid-column: 1; grid-row: 2; }
+#task13_2 > div:nth-child(3) { grid-column: 2; grid-row: 2; }
+#task13_2 > div:nth-child(4) { grid-column: 3; grid-row: 2; }
+#task13_2 > div:nth-child(5) { grid-column: 1 / -1; grid-row: 3; }
+
+#task14_1 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 50px);
+}
+#task14_1 > div:nth-child(1) { grid-column: 1; grid-row: 1; }
+#task14_1 > div:nth-child(2) { grid-column: 2; grid-row: 1; }
+#task14_1 > div:nth-child(3) { grid-column: 3; grid-row: 1; }
+#task14_1 > div:nth-child(4) { grid-column: 1 / span 2; grid-row: 2; }
+#task14_1 > div:nth-child(5) { grid-column: 3; grid-row: 2; }
+#task14_1 > div:nth-child(6) { grid-column: 1 / -1; grid-row: 3; }
+
+#task14_2 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 50px);
+}
+#task14_2 > div:nth-child(1) { grid-column: 1 / span 2; grid-row: 1; }
+#task14_2 > div:nth-child(2) { grid-column: 3; grid-row: 1; }
+#task14_2 > div:nth-child(3) { grid-column: 3; grid-row: 2; }
+#task14_2 > div:nth-child(5) { grid-column: 1; grid-row: 2; }
+#task14_2 > div:nth-child(4) { grid-column: 2 / span 2; grid-row: 3; }
+#task14_2 > div:nth-child(6) { grid-column: 1 / -1; grid-row: 4; }
+
+#task15_1 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 50px);
+}
+#task15_1 > div:nth-child(1) { grid-column: 1; grid-row: 1; }
+#task15_1 > div:nth-child(2) { grid-column: 2; grid-row: 2; }
+#task15_1 > div:nth-child(3) { grid-column: 3; grid-row: 3; }
+
+#task15_2 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 50px);
+}
+#task15_2 > div:nth-child(1) { grid-column: 1 / span 2; grid-row: 1; }
+#task15_2 > div:nth-child(2) { grid-column: 2 / span 2; grid-row: 2; }
+#task15_2 > div:nth-child(3) { grid-column: 1 / span 2; grid-row: 3; }
+#task15_2 > div:nth-child(4) { grid-column: 2 / span 2; grid-row: 4; }
+#task15_2 > div:nth-child(5) { grid-column: 1 / span 2; grid-row: 5; }
+
+#task16_1 {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20%; /*отступ между столбцами*/
+}
+
+#task17_1 {
+    row-gap: 25%;
+}
+
+#task18_1 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px; /* row-gap и column-gap */
+}
+#task18_2 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5% 10%; 
+}
+
+#task19_1 {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 100px);
+}
+
+#task19_2 {
+    grid-template-columns: 100px 200px 1fr 300px;
+    grid-template-rows: repeat(3, 100px);
+}

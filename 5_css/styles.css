@@ -1,0 +1,323 @@
+/* внешний блок */
+#task1-parent {
+	width: 300px;
+	height: 300px;
+	border: 1px dashed blue;
+}
+
+/* блок с отступом */
+#task1-child {
+	width: 200px;
+	height: 200px;
+	border: 1px solid orange;
+	margin: 45px;
+}
+
+/* внешний блок */
+#task2-parent {
+	width: 300px;
+	height: 300px;
+	border: 1px dashed blue;
+}
+
+/* средний блок */
+#task2-child {
+	height: 240px;
+	border: 1px dashed green;
+	margin: 30px;
+}
+
+/* внутренний блок */
+#task2-grandchild {
+	height: 160px;
+	border: 1px solid red;
+	margin: 40px;
+}
+
+/* внешний блок */
+#task3-parent {
+	width: 300px;
+	border: 1px solid red;
+}
+
+/* отступы по сторонам */
+#task3-child {
+	width: 100px;
+	height: 150px;
+	border: 1px solid green;
+
+	margin-top: 40px;
+	margin-right: 150px;
+	margin-bottom: 40px;
+	margin-left: 60px;
+}
+
+/* внешний блок */
+#task4-parent {
+	width: 200px;
+	height: 200px;
+	border: 1px solid orange;
+}
+
+/* четыре значения */
+#task4-child {
+	width: 100px;
+	height: 40px;
+	border: 1px dashed blue;
+	margin: 40px 60px 90px 20px;
+}
+
+/* внешний блок */
+#task5-parent {
+	width: 200px;
+	height: 200px;
+	border: 1px solid orange;
+}
+
+/* два значения */
+#task5-child {
+	width: 100px;
+	height: 40px;
+	border: 1px dashed blue;
+	margin: 80px 20px;
+}
+
+/* внешний блок */
+#task6-parent {
+	width: 200px;
+	height: 200px;
+	border: 1px solid orange;
+}
+
+/* три значения */
+#task6-child {
+	width: 100px;
+	height: 40px;
+	border: 1px dashed blue;
+	margin: 80px 20px 20px;
+}
+
+/* padding со всех сторон */
+#task7-elem {
+	width: 300px;
+	border: 1px solid red;
+	text-align: justify;
+	padding: 30px;
+}
+
+/* padding по сторонам */
+#task8-elem {
+	width: 300px;
+	border: 1px solid red;
+	text-align: justify;
+
+	padding-top: 40px;
+	padding-right: 50px;
+	padding-bottom: 60px;
+	padding-left: 70px;
+}
+
+/* четыре значения padding */
+#task9-elem {
+	width: 300px;
+	border: 1px solid red;
+	text-align: justify;
+	padding: 20px 40px 60px 80px;
+}
+
+/* box-sizing */
+#task10-elem1 {
+	width: 100px;
+	height: 100px;
+	background: #f1f1f1;
+	margin-bottom: 20px;
+}
+
+/* без расширения */
+#task10-elem2 {
+	width: 100px;
+	height: 100px;
+	background: #f1f1f1;
+	padding: 25px;
+	border: 10px solid green;
+	box-sizing: border-box;
+}
+
+/* блочные в строку */
+#task11-elem,
+#task11-elem2,
+#task11-elem3 {
+	width: 100px;
+	height: 100px;
+	margin-bottom: 20px;
+	border: 1px solid red;
+	display: inline-block;
+}
+
+/* строку в блочные */
+.task12-elem {
+	display: block;
+	width: 100px;
+	height: 100px;
+	border: 1px solid red;
+	margin-bottom: 20px;
+}
+
+/* центрирование блочных */
+#task13-parent {
+	width: 400px;
+	border: 1px solid red;
+	padding: 20px 0;
+}
+
+#task13-child1 {
+	width: 80px;
+	height: 80px;
+	border: 1px solid green;
+	margin: 0 auto;
+}
+
+#task13-child2 {
+	width: 160px;
+	height: 80px;
+	border: 1px solid green;
+	margin: 20px auto 0;
+}
+
+#task13-child3 {
+	width: 240px;
+	height: 80px;
+	border: 1px solid green;
+	margin: 20px auto 0;
+}
+
+/* центрирование ссылок */
+.task14-parent {
+	text-align: center;
+	padding: 10px 0;
+	border: 1px solid red;
+}
+
+/* ссылка справа */
+.task15-parent {
+	text-align: right;
+	padding: 10px 0;
+	border: 1px solid red;
+}
+
+/* центрирование строчно-блочных */
+.task16-parent {
+	text-align: center;
+	padding: 10px 0;
+	border: 1px solid red;
+}
+
+.task16-child {
+	display: inline-block;
+	padding: 10px;
+	border: 1px solid green;
+	margin: 0 5px;
+}
+
+/* строчно-блочный справа */
+.task17-parent {
+	text-align: right;
+	padding: 10px 0;
+	border: 1px solid red;
+}
+
+.task17-child {
+	display: inline-block;
+	padding: 10px;
+	border: 1px solid green;
+}
+
+/* флекс-элементы */
+.task18-parent {
+	display: flex;
+	width: 300px;
+	height: 200px;
+	border: 1px solid red;
+}
+
+.task18-child {
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+/* флекс без ширины родителя */
+.task19-parent {
+	display: flex;
+	border: 1px solid red;
+}
+
+.task19-child {
+	width: 300px;
+	height: 100px;
+	border: 1px solid green;
+}
+
+/* строчно-блочный родитель */
+.task20-parent {
+	display: inline-flex;
+	border: 1px solid red;
+}
+
+.task20-child {
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+/* padding родителя */
+.task21-parent {
+	display: inline-flex;
+	padding: 10px;
+	border: 1px solid red;
+}
+
+.task21-child {
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+/* margin потомков */
+.task22-parent {
+	display: inline-flex;
+	border: 1px solid red;
+}
+
+.task22-child {
+	margin: 10px;
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+/* выравнивание по центру */
+.task23-parent {
+	display: flex;
+	justify-content: center;
+	width: 300px;
+	border: 1px solid red;
+}
+
+.task23-child {
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+.task24-child {
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+.task25-child {
+	width: 50px;
+	height: 50px;
+	border: 1px solid green;
+}

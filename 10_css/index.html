@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика HTML и CSS: Макеты и меню</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         Задания на меню (Создание меню в CSS)
+         ========================================== -->
+    
+    <!-- №1: Горизонтальное меню с активным пунктом -->
+    <div class="menu-task1">
+        <a href="#">home</a>
+        <a href="#" class="active">blog</a>
+        <a href="#">photos</a>
+        <a href="#">about us</a>
+        <a href="#">contacts</a>
+    </div>
+
+    <!-- №2: Вертикальное меню -->
+    <div class="menu-task2">
+        <a href="#">home</a>
+        <a href="#">blog</a>
+        <a href="#">photos</a>
+        <a href="#">about us</a>
+        <a href="#">contacts</a>
+    </div>
+
+    <!-- №3: Горизонтальное меню на всю ширину -->
+    <div class="menu-task3">
+        <a href="#">home</a>
+        <a href="#" class="active">blog</a>
+        <a href="#">photos</a>
+        <a href="#">about us</a>
+        <a href="#">contacts</a>
+    </div>
+
+    <!-- ==========================================
+         Одноколоночный макет (Задания №1, 2, 3)
+         ========================================== -->
+    <div class="wrapper-single">
+        <div class="menu-single">
+            <a href="#">link text 1</a>
+            <a href="#" class="active">link text 2</a>
+            <a href="#">link text 3</a>
+            <a href="#">link text 4</a>
+            <a href="#">link text 5</a>
+        </div>
+        <div class="content-single">
+            <h1>Proin tristique lorem</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat.</p>
+            <p>Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.</p>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         Макет с несколькими врапперами (Задание №1)
+         ========================================== -->
+    <div class="wrapper-multi">
+        <div class="center">
+            <h2>Заголовок первого блока</h2>
+            <p>Текст первого блока с белым фоном.</p>
+        </div>
+    </div>
+    
+    <div class="wrapper-multi line">
+        <div class="center">
+            <h2>Заголовок второго блока</h2>
+            <p>Текст второго блока с зеленым фоном.</p>
+        </div>
+    </div>
+
+    <div class="wrapper-multi">
+        <div class="center">
+            <h2>Заголовок третьего блока</h2>
+            <p>Текст третьего блока с белым фоном.</p>
+        </div>
+    </div>
+
+    <div class="wrapper-multi line">
+        <div class="center">
+            <h2>Заголовок четвертого блока</h2>
+            <p>Текст четвертого блока с зеленым фоном.</p>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         Семантические теги (Задание №1)
+         ========================================== -->
+    <div id="wrapper-semantic">
+        <header>
+            <nav>
+                <a href="#">Главная</a>
+                <a href="#">О нас</a>
+                <a href="#">Контакты</a>
+            </nav>
+        </header>
+        <div id="container-semantic">
+            <aside>
+                Боковая панель (sidebar)
+            </aside>
+            <main>
+                Основной контент (content)
+            </main>
+        </div>
+        <footer>
+            Подвал сайта (footer)
+        </footer>
+    </div>
+
+    <!-- ==========================================
+         Тег section (Задание №1)
+         ========================================== -->
+    <div id="content-section">
+        <h1>Главный заголовок страницы</h1>
+        
+        <section>
+            <h2>Заголовок первой секции</h2>
+            <p>Текст первой секции.</p>
+            <p>Еще текст первой секции.</p>
+        </section>
+        
+        <section>
+            <h2>Заголовок второй секции</h2>
+            <p>Текст второй секции.</p>
+            <p>Еще текст второй секции.</p>
+        </section>
+    </div>
+
+    <!-- ==========================================
+         Практика на макетах (Трехколоночный макет из скриншота браузера)
+         ========================================== -->
+    <div class="layout-wrapper">
+        <header class="layout-header">
+            <div class="block">
+                <div class="sitename">site.com</div>
+                <nav class="layout-nav">
+                    <a href="#" class="active">home</a>
+                    <a href="#">blog</a>
+                    <a href="#">photos</a>
+                    <a href="#">about us</a>
+                    <a href="#">contacts</a>
+                </nav>
+            </div>
+        </header>
+        
+        <div class="layout-container">
+            <aside class="layout-left">
+                <h3>Left Sidebar</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </aside>
+            
+            <main class="layout-content">
+                <h1>Main Content</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                <p>Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat.</p>
+            </main>
+            
+            <aside class="layout-right">
+                <h3>Right Sidebar</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </aside>
+        </div>
+        
+        <footer class="layout-footer">
+            footer
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,483 @@
+/*  Группировка селекторов  */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/*  Общие свойства при группировке  */
+h2 {
+    color: blue;
+}
+h3 {
+    font-size: 16px;
+    color: red;
+}
+h1, h2, h3 {
+    color: red;
+}
+
+/*  Селектор потомков */
+ul i {
+    color: red;
+}
+p i {
+    color: green;
+}
+p b i {
+    color: red;
+}
+
+/*  Дочерний селектор  */
+li > b {
+    color: red;
+}
+
+/*  Классы */
+.odd {
+    color: red;
+}
+.eve {
+    color: green;
+}
+.eee {
+    color: red;
+    font-size: 20px;
+}
+.zzz {
+    font-size: 30px;
+}
+.ggg {
+    font-size: 35px;
+}
+.eee, .zzz {
+    line-height: 1.5;
+    font-family: Arial;
+}
+.eee, .zzz, .ggg {
+    text-align: center;
+    font-family: Arial;
+}
+
+/*  Тег span  */
+.xxx {
+    font-size: 30px;
+}
+
+/* Тег div */
+.block1 {
+    color: red;
+}
+.block2 {
+    color: green;
+}
+.block3 {
+    color: skyblue;
+}
+.red {
+    color: red;
+}
+.green {
+    color: green;
+}
+
+/*  Тег с классом  */
+.header {
+    color: red;
+}
+h2.header {
+    font-size: 40px;
+}
+h3.header {
+    font-size: 30px;
+}
+
+/*  Селектор потомков и классы  */
+.block h2 {
+    color: red;
+}
+.block p {
+    color: green;
+}
+.eee i {
+    color: red;
+}
+
+/* Сложные комбинации селектора потомков и классов  */
+.eee .bbb {
+    color: red;
+}
+.eee h2 {
+    color: red;
+}
+.eee h2.bbb {
+    color: red;
+}
+.eee h3.bbb {
+    color: red;
+}
+.eee p.bbb {
+    color: red;
+}
+.eee .bbb .kkk {
+    color: red;
+}
+
+
+p.bbb {
+    color: red;
+}
+p .bbb {
+    color: red;
+}
+.eee p.bbb {
+    color: red;
+}
+.eee p .bbb {
+    color: red;
+}
+
+/* Несколько классов  */
+.success {
+    color: green;
+}
+.error {
+    color: red;
+}
+.large {
+    font-size: 30px;
+}
+.small {
+    font-size: 20px;
+}
+.cls1 {
+    color: blue;
+}
+.cls2 {
+    font-size: 25px;
+}
+.cls3 {
+    font-family: Arial;
+}
+
+/*  id  */
+#elem1 {
+    color: red;
+}
+#elem2 {
+    color: green;
+}
+#elem3 {
+    color: skyblue;
+} 
+#block {
+    color: red;
+    font-family: Arial;
+}
+.text {
+    font-size: 30px;
+}
+
+/*  id и потомки  */
+#elem h2 {
+    color: red;
+}
+#elem .text {
+    color: red;
+}
+#elem p.text {
+    color: red;
+}
+#elem li.text {
+    color: red;
+}
+
+/*  Несколько классов слитно  */
+.eee.zzz.ccc {
+    color: red;
+}
+.bbb.zzz {
+    color: red;
+}
+h2.bbb.zzz {
+    color: red;
+}
+#elem.bbb {
+    color: red;
+}
+#elem.bbb.zzz {
+    color: red;
+}
+h2#elem.bbb {
+    color: red;
+}
+
+/*  Ошибка при нескольких селекторах  */
+h2.zzz {
+    color: red;
+}
+h2 .zzz {
+    color: red;
+}
+.bbb .zzz {
+    color: red;
+}
+.bbb.zzz.xxx {
+    color: red;
+}
+.bbb .zzz.xxx {
+    color: red;
+}
+.bbb.zzz .xxx {
+    color: red;
+}
+.bbb .zzz .xxx {
+    color: red;
+}
+#elem .bbb {
+    color: red;
+}
+
+/*  Группировка сложных селекторов  */
+#block h1, #block h2 {
+    text-align: center;
+}
+#block h1 {
+    font-size: 30px;
+}
+#block h2 {
+    font-size: 20px;
+}
+#block h1, #block h2, #block h3 {
+    text-align: center;
+}
+#block h3 {
+    font-size: 16px;
+    color: red;
+}
+#block h1.eee, #block h2.zzz {
+    text-align: center;
+}
+#block h1.eee {
+    font-size: 30px;
+}
+#block h2.zzz {
+    font-size: 20px;
+}
+.xxx .kkk, .eee h2.zzz, #eee h2 {
+    text-align: center;
+}
+.eee h2.zzz, .xxx {
+    text-align: center;
+}
+
+/*  Практика на комбинации селекторов  */
+div p {
+    color: red;
+}
+div h2 {
+    color: red;
+}
+#block p {
+    color: red;
+}
+#block h2 {
+    color: red;
+}
+.bbb {
+    color: red;
+}
+#block .bbb {
+    color: red;
+}
+h2.bbb {
+    color: red;
+}
+#block p.bbb {
+    color: red;
+}
+.bbb, .xxx {
+    color: red;
+}
+p.bbb, h2.xxx {
+    color: red;
+}
+#block p.bbb, #block p.xxx {
+    color: red;
+}
+.fff {
+    color: red;
+}
+.fff p {
+    color: red;
+}
+p.fff {
+    color: red;
+}
+.fff .bbb {
+    color: red;
+}
+.fff h2.bbb {
+    color: red;
+}
+
+/*  Приоритет селекторов  */
+h2 {
+    font-size: 20px;
+}
+h2 {
+    font-size: 30px;
+}
+h2 {
+    font-size: 20px;
+    color: blue;
+}
+h2 {
+    font-style: italic;
+    color: red;
+}
+
+/*  Соседний селектор  */
+#elem + li {
+    color: red;
+}
+.elem + li {
+    color: red;
+}
+
+/*  Родственный селектор  */
+#elem ~ li {
+    color: red;
+}
+
+/*  Универсальный селектор  */
+main * p {
+    color: red;
+}
+
+/*  Селекторы по атрибутам  */
+[title] {
+    color: red;
+}
+p[title] {
+    color: red;
+}
+p[title="hello"] {
+    color: red;
+}
+a[href^="http://"] {
+    color: red;
+}
+a[href$=".html"] {
+    color: red;
+}
+p[title*="hello"] {
+    color: red;
+}
+p[class^="top-"] {
+    color: red;
+}
+
+/*  Состояния ссылок  */
+a:link {
+    color: skyblue;
+}
+a:visited {
+    color: green;
+}
+a:hover {
+    color: red;
+    text-decoration: none;
+}
+a:active {
+    color: black;
+}
+
+/*  Обычное использование состояний ссылок  */
+a {
+    color: skyblue;
+    text-decoration: none;
+}
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/*  Сложные селекторы с состояниями ссылок  */
+#test a {
+    color: red;
+}
+#test a:hover {
+    text-decoration: none;
+}
+
+/*  Ссылка с классом  */
+a.zzz {
+    color: red;
+}
+a.zzz:hover {
+    text-decoration: none;
+}
+#block a.zzz {
+    color: red;
+}
+#block a.zzz:hover {
+    text-decoration: none;
+}
+.block a.zzz {
+    color: red;
+}
+.block a.zzz:hover {
+    text-decoration: none;
+}
+
+/*  Выборка по позиции  */
+.ps li:nth-child(3) {
+    color: red;
+}
+.ps li:nth-child(odd) {
+    color: red;
+}
+.ps li:nth-child(even) {
+    color: green;
+}
+.ps li:nth-child(3n) {
+    color: red;
+}
+.ps li:nth-last-child(2) {
+    color: red;
+}
+
+/*  Пустые элементы  */
+.sees li {
+    border: 1px solid red;
+}
+.sees li:empty {
+    border: 1px solid blue;
+}
+
+/*  По позиции и типу  */
+.pts p:first-of-type {
+    color: red;
+}
+.pts p:last-of-type {
+    color: green;
+}
+.pts p:nth-of-type(2n) {
+    color: blue;
+}
+.pts p:nth-last-of-type(2) {
+    color: orange;
+}
+.pts-only p:only-of-type {
+    color: purple;
+}
+
+/*  Селектор отрицания  */
+.ns1 li:not(.elem) {
+    color: red;
+}
+.ns2 li:not(:first-child) {
+    color: red;
+}
+.ns3 li:not(:first-child):not(:last-child) {
+    color: red;
+}

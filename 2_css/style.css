@@ -1,0 +1,87 @@
+/* ===== Базовые стили ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #222;
+    padding: 20px;
+}
+
+/* ===== Цвета заголовков (задание №1: ключевые слова) ===== */
+h1 {
+    color: green;
+    text-align: right;          /* выравнивание h1 по правому краю */
+    font-size: 50px;            /* размер шрифта 50px */
+    text-align: center;         /* по заданию про размер шрифта — по центру */
+}
+
+h2 {
+    color: blue;
+    text-align: center;         /* по центру */
+    font-style: italic;         /* курсив */
+    font-size: 40px;            /* 40px */
+    font-weight: normal;        /* отменить жирность */
+    width: 300px;               /* ширина 300px */
+    margin: 0 auto;             /* центрирование блока шириной 300px */
+}
+
+h3 {
+    color: red;
+}
+
+/* ===== Абзацы ===== */
+p {
+    color: orange;              /* оранжевый цвет */
+    font-size: 30px;            /* 30px */
+    width: 300px;               /* ширина 300px */
+    text-align: justify;        /* по правому и левому краю одновременно */
+    line-height: 45px;          /* line-height без единиц: 30 + 15 = 45px */
+}
+
+/* ===== Таблицы ===== */
+table {
+    width: 500px;               /* ширина таблицы 500px */
+    height: 300px;              /* высота 300px */
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+td {
+    font-weight: bold;          /* жирный */
+    text-align: center;         /* по центру */
+    border: 1px solid #333;
+    padding: 5px;
+}
+
+th {
+    font-weight: normal;        /* нежирный */
+    text-align: left;           /* по левому краю */
+    border: 1px solid #333;
+    padding: 5px;
+}
+
+/* ===== Текст: подчеркивание / надчеркивание / зачеркивание ===== */
+.underline-text {
+    color: black;
+    text-decoration: underline;
+}
+
+.overline-text {
+    color: red;
+    text-decoration: overline;
+}
+
+.line-through-text {
+    color: green;
+    text-decoration: line-through;
+}
+
+/* ===== Ссылки без подчеркивания ===== */
+.no-decor a {
+    color: red;
+    text-decoration: none;
+}
+
+/* ===== Практическое задание: открыть в дочернем окне ===== */
+a[target="_blank"] {
+    /* визуально никак не меняется, но открывается в новом окне */
+}
